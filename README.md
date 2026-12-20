@@ -28,9 +28,9 @@ The chatbot retrieves relevant information from uploaded PDF documents using vec
 
 
 ### 🤖 Chatbot Response
-![Chatbot Response 1](images/respose1.PNG)
+![Chatbot Response 1](images/response1.PNG)
 
-![Chatbot Response 2](images/respose2.PNG)
+![Chatbot Response 2](images/response2.PNG)
 
 ---
 
